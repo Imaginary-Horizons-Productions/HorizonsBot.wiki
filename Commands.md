@@ -6,12 +6,12 @@
 > Cooldown: 300 second(s)
 
 Send a ping to the current channel
-#### message
-The text of the notification
-#### type (optional)
+#### type
 > Choices: `Only online users in this channel`, `All users in this channel`
 
 Who to notify
+#### message
+The text of the notification
 ### /at-event
 > Permission Level: ViewChannel
 
