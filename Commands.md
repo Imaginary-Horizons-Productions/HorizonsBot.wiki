@@ -64,8 +64,8 @@ Change the configuration of the current club
 Send a user (default: self) an invite to a club
 #### club-id (optional)
 The club text channel's id
-#### invitee (optional)
-The user's mention
+#### invitees (optional)
+The mention(s) of the user(s)
 ### /club-kick
 > Permission Level: ManageChannels
 
