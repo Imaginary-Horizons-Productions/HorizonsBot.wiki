@@ -47,7 +47,7 @@ Set up a club (a text and voice channel)
 #### club-host
 The user's mention
 ### /club-config
-> Permission Level: ManageChannels
+> Permission Level: ManageMessages
 
 > Usable in DMs: false
 
@@ -67,7 +67,7 @@ The club text channel's id
 #### invitees (optional)
 The mention(s) of the user(s)
 ### /club-kick
-> Permission Level: ManageChannels
+> Permission Level: ManageMessages
 
 > Usable in DMs: false
 
@@ -87,7 +87,7 @@ Prevent the user from rejoining?
 
 Leave this club
 ### /club-update-host
-> Permission Level: ManageChannels
+> Permission Level: ManageMessages
 
 > Usable in DMs: false
 
@@ -97,7 +97,7 @@ Promote another user to club host
 #### user
 The user's mention
 ### /club-send-reminder
-> Permission Level: ManageChannels
+> Permission Level: ManageMessages
 
 > Usable in DMs: false
 
@@ -105,7 +105,7 @@ The user's mention
 
 Re-post the reminder message for the club's next meeting
 ### /club-sunset
-> Permission Level: ManageChannels
+> Permission Level: ManageMessages
 
 > Usable in DMs: false
 
