@@ -1,3 +1,10 @@
+### /about
+
+> Usable in DMs: false
+
+> Cooldown: 3 second(s)
+
+Get the HorizonsBot credits
 ### /at-channel
 > Permission Level: ViewChannel
 
@@ -46,6 +53,10 @@ Disallow/Re-allow a user to use /at-channel
 Set up a club (a text and voice channel)
 #### club-host
 The user's mention
+#### voice-channel-type
+> Choices: `stage`, `private`
+
+Stage channels are visible to everyone
 ### /club-config
 > Permission Level: ManageMessages
 
@@ -121,23 +132,14 @@ Number of hours to delay deleting the club
 > Cooldown: 3 second(s)
 
 Get a link to HorizonsBot's commands page
-### /info
+### /data-policy
+> Permission Level: ViewChannel
 
-> Usable in DMs: false
+> Usable in DMs: true
 
 > Cooldown: 3 second(s)
 
-Get info about the server or HorizonsBot
-#### /info horizonsbot-credits
-Get the HorizonsBot credits
-#### /info server-rules
-Get the server rules
-#### /info horizonsbot-data-policy
-See what data HorizonsBot collects and what it does with it
-#### /info roles-rundown
-See what the roles on the server mean and how to get them
-#### /info press-kit
-Get info on Imaginary Horizons as a brand
+Get a link to the HorizonsBot's Data Policy page
 ### /list
 
 > Usable in DMs: true
@@ -202,6 +204,20 @@ Post a reference message in this channel
 > Choices: `the petiton list`, `the club list`, `the rules embed`, `the press kit`
 
 which message to post
+### /press-kit
+
+> Usable in DMs: false
+
+> Cooldown: 3 second(s)
+
+Get info on Imaginary Horizons as a brand
+### /roles-rundown
+
+> Usable in DMs: false
+
+> Cooldown: 3 second(s)
+
+See what the roles on the server mean and how to get them
 ### /roll
 > Permission Level: ViewChannel
 
@@ -218,6 +234,13 @@ The dice to roll in #d# format
 Choose output display option
 #### label (optional)
 Text after the roll
+### /server-rules
+
+> Usable in DMs: false
+
+> Cooldown: 3 second(s)
+
+Get the server rules
 ### /timestamp
 
 > Usable in DMs: true
