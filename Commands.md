@@ -1,12 +1,11 @@
-### /undefined
+### /about
 
 > Usable in DMs: false
 
 > Cooldown: 3 second(s)
 
 Get the HorizonsBot credits
-### /undefined
-> Permission Level: ViewChannel
+### /at-channel
 
 > Usable in DMs: false
 
@@ -19,8 +18,7 @@ Send a ping to the current channel
 Who to notify
 #### message
 The text of the notification
-### /undefined
-> Permission Level: ViewChannel
+### /at-event
 
 > Usable in DMs: false
 
@@ -31,7 +29,7 @@ Send a ping to users interested in an event
 The id of the event to make an announcement for
 #### message
 The text of the notification
-### /undefined
+### /at-permission
 > Permission Level: ManageRoles
 
 > Usable in DMs: false
@@ -43,7 +41,7 @@ Disallow/Re-allow a user to use /at-channel
 (moderator) Prevent a user from using /at-channel
 #### /undefined allow
 (moderator) Re-allow a user to use /at-channel
-### /undefined
+### /club-add
 > Permission Level: ManageChannels
 
 > Usable in DMs: false
@@ -57,7 +55,7 @@ The user's mention
 > Choices: `stage`, `private`
 
 Stage channels are visible to everyone
-### /undefined
+### /club-config
 > Permission Level: ManageMessages
 
 > Usable in DMs: false
@@ -65,7 +63,7 @@ Stage channels are visible to everyone
 > Cooldown: 3 second(s)
 
 Change the configuration of the current club
-### /undefined
+### /club-invite
 
 > Usable in DMs: true
 
@@ -76,7 +74,7 @@ Send a user (default: self) an invite to a club
 The club text channel's id
 #### invitees (optional)
 The mention(s) of the user(s)
-### /undefined
+### /club-kick
 > Permission Level: ManageMessages
 
 > Usable in DMs: false
@@ -88,14 +86,14 @@ Remove a user from a club
 The user's mention
 #### ban (optional)
 Prevent the user from rejoining?
-### /undefined
+### /club-leave
 
 > Usable in DMs: false
 
 > Cooldown: 3 second(s)
 
 Leave this club
-### /undefined
+### /club-update-host
 > Permission Level: ManageMessages
 
 > Usable in DMs: false
@@ -105,7 +103,7 @@ Leave this club
 Promote another user to club host
 #### user
 The user's mention
-### /undefined
+### /club-send-reminder
 > Permission Level: ManageMessages
 
 > Usable in DMs: false
@@ -113,7 +111,7 @@ The user's mention
 > Cooldown: 3 second(s)
 
 Re-post the reminder message for the club's next meeting
-### /undefined
+### /club-sunset
 > Permission Level: ManageMessages
 
 > Usable in DMs: false
@@ -123,21 +121,21 @@ Re-post the reminder message for the club's next meeting
 Delete a club on a delay
 #### delay
 Number of hours to delay deleting the club
-### /undefined
+### /commands
 
 > Usable in DMs: true
 
 > Cooldown: 3 second(s)
 
 Get a link to HorizonsBot's commands page
-### /undefined
+### /data-policy
 
 > Usable in DMs: true
 
 > Cooldown: 3 second(s)
 
 Get a link to the HorizonsBot's Data Policy page
-### /undefined
+### /list
 
 > Usable in DMs: true
 
@@ -148,7 +146,7 @@ Get the petition or club list
 > Choices: `Get the list of open topic petitions`, `Get the list of clubs on the server`
 
 The list to get
-### /undefined
+### /manage-mods
 > Permission Level: ManageGuild
 
 > Usable in DMs: false
@@ -160,7 +158,7 @@ Promote/demote a user to moderator
 (moderator) Add a user to the moderator list
 #### /undefined demote
 (moderator) Remove a user from the moderator list
-### /undefined
+### /petition-check
 
 > Usable in DMs: false
 
@@ -169,7 +167,7 @@ Promote/demote a user to moderator
 Check how many more petitions a topic needs
 #### topic
 The petition to check
-### /undefined
+### /petition-veto
 > Permission Level: ManageChannels
 
 > Usable in DMs: true
@@ -179,7 +177,7 @@ The petition to check
 Veto a petition
 #### topic
 The petition to close
-### /undefined
+### /petition
 
 > Usable in DMs: false
 
@@ -188,7 +186,7 @@ The petition to close
 Petition for a topic text channel
 #### topic-name
 Make sure the topic doesn't already exist
-### /undefined
+### /post-reference
 > Permission Level: ManageChannels
 
 > Usable in DMs: false
@@ -200,21 +198,21 @@ Post a reference message in this channel
 > Choices: `the petiton list`, `the club list`, `the rules embed`, `the press kit`
 
 which message to post
-### /undefined
+### /press-kit
 
 > Usable in DMs: false
 
 > Cooldown: 3 second(s)
 
 Get info on Imaginary Horizons as a brand
-### /undefined
+### /roles-rundown
 
 > Usable in DMs: false
 
 > Cooldown: 3 second(s)
 
 See what the roles on the server mean and how to get them
-### /undefined
+### /roll
 > Permission Level: SendMessages
 
 > Usable in DMs: true
@@ -230,14 +228,14 @@ The dice to roll in #d# format
 Choose output display option
 #### label (optional)
 Text after the roll
-### /undefined
+### /server-rules
 
 > Usable in DMs: false
 
 > Cooldown: 3 second(s)
 
 Get the server rules
-### /undefined
+### /timestamp
 
 > Usable in DMs: true
 
@@ -252,7 +250,7 @@ The timestamp to start from (default: now)
 3600 seconds
 #### minutes-from-start (optional)
 60 seconds
-### /undefined
+### /topic-add
 > Permission Level: ManageChannels
 
 > Usable in DMs: false
@@ -262,7 +260,7 @@ The timestamp to start from (default: now)
 Set up a topic
 #### topic-name
 The new topic
-### /undefined
+### /version
 
 > Usable in DMs: true
 
