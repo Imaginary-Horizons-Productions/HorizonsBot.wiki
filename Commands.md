@@ -37,10 +37,10 @@ The text of the notification
 > Cooldown: 3 second(s)
 
 Disallow/Re-allow a user to use /at-channel
-#### /undefined disallow
-(moderator) Prevent a user from using /at-channel
 #### /undefined allow
 (moderator) Re-allow a user to use /at-channel
+#### /undefined disallow
+(moderator) Prevent a user from using /at-channel
 ### /club-add
 > Permission Level: ManageChannels
 
