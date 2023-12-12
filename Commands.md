@@ -267,5 +267,7 @@ The new topic
 > Cooldown: 3 second(s)
 
 Get HorizonsBot's version notes
-#### full-notes
-Get the file with the full version notes?
+#### notes-length
+> Choices: `Last version`, `Full change log`
+
+Get the changes in last version or the full change log
