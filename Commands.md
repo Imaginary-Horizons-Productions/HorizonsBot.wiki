@@ -107,6 +107,13 @@ The user's mention
 > Cooldown: 3 second(s)
 
 Re-post the reminder message for the club's next meeting
+### /club-skip-meeting
+
+> Usable in DMs: false
+
+> Cooldown: 3 second(s)
+
+Skip the next club meeting, cancelling/resetting reminders
 ### /club-sunset
 
 > Usable in DMs: false
