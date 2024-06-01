@@ -144,10 +144,10 @@ Get a link to the HorizonsBot's Data Policy page
 > Cooldown: 3 second(s)
 
 Get the petition or club list
-#### list-type
-> Choices: `Get the list of open topic petitions`, `Get the list of clubs on the server`
-
-The list to get
+#### /undefined clubs
+Get the list of clubs on the server
+#### /undefined petitions
+Get the list of open topic petitions
 ### /manage-mods
 > Permission Level: ManageGuild
 
