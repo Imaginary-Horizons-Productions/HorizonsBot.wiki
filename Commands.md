@@ -197,7 +197,7 @@ Make sure the topic doesn't already exist
 
 Post a reference message in this channel
 #### reference
-> Choices: `the petiton list`, `the club list`, `the rules embed`, `the press kit`
+> Choices: `the petiton list`, `the club list`, `the rules embed`, `the press kit`, `the proxy thread hub embed`
 
 which message to post
 ### /press-kit
@@ -207,6 +207,20 @@ which message to post
 > Cooldown: 3 second(s)
 
 Get info on Imaginary Horizons as a brand
+### /proxy-thread
+> Permission Level: SendMessagesInThreads
+
+> Usable in DMs: false
+
+> Cooldown: 3 second(s)
+
+Manage proxy threads
+#### /undefined create
+Create a new proxy thread
+#### /undefined disband
+Disband a proxy thread
+#### /undefined rename
+Rename one of your proxy threads
 ### /roles-rundown
 
 > Usable in DMs: false
