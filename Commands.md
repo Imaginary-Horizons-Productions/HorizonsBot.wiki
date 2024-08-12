@@ -63,16 +63,13 @@ Stage channels are visible to everyone
 
 Change the configuration of the current club
 ### /club-invite
+> Permission Level: SendMessages
 
 > Usable in DMs: true
 
 > Cooldown: 3 second(s)
 
-Send a user (default: self) an invite to a club
-#### club-id (optional)
-The club text channel's id
-#### invitees (optional)
-The mention(s) of the user(s)
+Send a user an invite to a club
 ### /club-kick
 
 > Usable in DMs: false
