@@ -127,6 +127,26 @@ Number of hours to delay deleting the club
 > Cooldown: 3 second(s)
 
 Get a link to HorizonsBot's commands page
+### /create-opt-in-channel
+> Permission Level: ManageChannels
+
+> Usable in DMs: false
+
+> Cooldown: 3 second(s)
+
+Set up an opt-in channel without petitions
+#### channel-name
+Discord forces channel names to lowercase
+### /create-pingable-role
+> Permission Level: ManageRoles
+
+> Usable in DMs: false
+
+> Cooldown: 3 second(s)
+
+Set up a Pingable Role without petitions
+#### role-name
+Make sure the role doesn't already exist
 ### /data-policy
 
 > Usable in DMs: true
@@ -157,15 +177,24 @@ Promote/demote a user to moderator
 (moderator) Add a user to the moderator list
 #### /undefined demote
 (moderator) Remove a user from the moderator list
-### /petition-check
+### /petition-check-channel
 
 > Usable in DMs: false
 
 > Cooldown: 3 second(s)
 
-Check how many more petitions a topic needs
-#### topic
-The petition to check
+Check how many more signatures a channel petition needs
+#### channel-petition (optional)
+The Opt-In Channel petition to check
+### /petition-check-role
+
+> Usable in DMs: false
+
+> Cooldown: 3 second(s)
+
+Check how many more signatures a role petition needs
+#### role-petition (optional)
+The Pingable Role petition to check
 ### /petition-veto
 > Permission Level: ManageChannels
 
@@ -174,17 +203,18 @@ The petition to check
 > Cooldown: 3 second(s)
 
 Veto a petition
-#### topic
-The petition to close
 ### /petition
+> Permission Level: SendMessages
 
 > Usable in DMs: false
 
 > Cooldown: 3 second(s)
 
-Petition for a topic text channel
-#### topic-name
-Make sure the topic doesn't already exist
+Allows server members to petition for text-channels or pingable roles
+#### /undefined pingable-role
+A role for pinging server members for grouping up
+#### /undefined opt-in-channel
+Make sure the channel doesn't already exist
 ### /post-reference
 > Permission Level: ManageChannels
 
@@ -248,6 +278,18 @@ Text after the roll
 > Cooldown: 3 second(s)
 
 Get the server rules
+### /set-pingable-role-emoji
+> Permission Level: ManageRoles
+
+> Usable in DMs: false
+
+> Cooldown: 3 second(s)
+
+Set the emoji show with a Pingable Role in Onboarding
+#### role-id
+The role to update in onboarding
+#### emoji
+The emoji to add
 ### /timestamp
 
 > Usable in DMs: true
@@ -263,16 +305,6 @@ The timestamp to start from (default: now)
 3600 seconds
 #### minutes-from-start (optional)
 60 seconds
-### /topic-add
-> Permission Level: ManageChannels
-
-> Usable in DMs: false
-
-> Cooldown: 3 second(s)
-
-Set up a topic
-#### topic-name
-The new topic
 ### /version
 
 > Usable in DMs: true
