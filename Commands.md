@@ -107,9 +107,9 @@ Skip the next club meeting, cancelling/resetting reminders
 
 > Cooldown: 3 seconds
 
-Delete a club on a delay
+Remove a club's voice channel and remove it from the club dictionary on a delay
 #### delay
-Number of hours to delay deleting the club
+Number of hours to delay archiving the club
 ### /commands
 > Usable in: DMs, Servers, and Group DMs
 
