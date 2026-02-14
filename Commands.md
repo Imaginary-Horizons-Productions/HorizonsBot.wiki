@@ -268,20 +268,6 @@ Set the emoji show with a Pingable Role in Onboarding
 The role to update in onboarding
 #### emoji
 The emoji to add
-### /timestamp
-> Usable in: DMs, Servers, and Group DMs
-
-> Cooldown: 3 seconds
-
-Calculate the unix timestamp for a moment in time, which Discord displays with timezones applied
-#### start (optional)
-The timestamp to start from (default: now)
-#### days-from-start (optional)
-86400 seconds
-#### hours-from-start (optional)
-3600 seconds
-#### minutes-from-start (optional)
-60 seconds
 ### /version
 > Usable in: DMs, Servers, and Group DMs
 
