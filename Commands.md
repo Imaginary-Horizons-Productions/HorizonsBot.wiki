@@ -268,6 +268,14 @@ Set the emoji show with a Pingable Role in Onboarding
 The role to update in onboarding
 #### emoji
 The emoji to add
+### /upload-emote
+> Usable in: Servers
+
+> Cooldown: 3 seconds
+
+> Permission Level: CreateGuildExpressions
+
+Upload and record a user-submitted emoji for BountyBot Community Emotes
 ### /version
 > Usable in: DMs, Servers, and Group DMs
 
