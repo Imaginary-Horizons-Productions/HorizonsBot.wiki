@@ -48,10 +48,6 @@ The text of the notification
 Set up a club (a text and voice channel)
 #### club-host
 The user's mention
-#### voice-channel-type
-> Choices: `stage`, `private`
-
-Stage channels are visible to everyone
 ### /club-config
 > Usable in: Servers
 
