@@ -86,12 +86,6 @@ Leave this club
 Promote another user to club host
 #### user
 The user's mention
-### /club-send-reminder
-> Usable in: Servers
-
-> Cooldown: 3 seconds
-
-Re-post the reminder message for the club's next meeting
 ### /club-skip-meeting
 > Usable in: Servers
 
