@@ -48,6 +48,8 @@ The text of the notification
 Set up a club (a text and voice channel)
 #### club-host
 The user's mention
+#### club-name (optional)
+A name for the new club
 ### /club-config
 > Usable in: Servers
 
